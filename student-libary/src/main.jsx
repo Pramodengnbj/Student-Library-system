@@ -4,12 +4,12 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import App from './App'
 import Home from './pages/Home'
 import BrowseBooks from './pages/BrowseBooks'
-import AddBook from './pages/AddBook'
+import AddBook from './pages/AddBooks'
 import BookDetails from './pages/BookDetails'
 import './index.css'
 import { Provider } from 'react-redux';
 import { store } from './redux/store';
-import Error from '../Components/error'
+import Error from './components/Error'
 
 const router = createBrowserRouter([
   {
